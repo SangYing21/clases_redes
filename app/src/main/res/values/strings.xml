@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Inventario de Redes</string>
+    <string name="agregar_producto">Agregar Producto</string>
+    <string name="editar_producto">Editar Producto</string>
+    <string name="buscar_productos">Buscar productos...</string>
+    <string name="nombre">Nombre</string>
+    <string name="categoria">Categoría</string>
+    <string name="cantidad">Cantidad</string>
+    <string name="foto_producto">Foto del producto</string>
+    <string name="seleccionar_foto">Seleccionar Foto</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="editar">Editar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="confirmar_eliminacion">¿Está seguro de eliminar este producto?</string>
+    <string name="si">Sí</string>
+    <string name="no">No</string>
+    <string name="error">Error</string>
+    <string name="exito">Éxito</string>
+    <string name="producto_agregado">Producto agregado correctamente</string>
+    <string name="producto_actualizado">Producto actualizado correctamente</string>
+    <string name="producto_eliminado">Producto eliminado correctamente</string>
+    <string name="campos_requeridos">Por favor complete todos los campos requeridos</string>
+    <string name="cargando">Cargando...</string>
+    <string name="refresh">Actualizar</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "442344593740",
+    "project_id": "net1-d2726",
+    "storage_bucket": "net1-d2726.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:442344593740:android:b212100db2974c8a98d7e9",
+        "android_client_info": {
+          "package_name": "com.example.net"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAutQtka5lokiwJFTm0VrWl2iYpQUGYzII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
